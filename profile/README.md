@@ -1,7 +1,11 @@
 <p align="center">
-  <a href="https://heysound.github.io/"><img width="60" height="60" src="https://raw.githubusercontent.com/HeySound/.github/main/profile/mark.svg" alt="HeySound"></a>
+  <a href="https://heysound.github.io/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HeySound/.github/main/profile/mark-dark.svg">
+      <img width="236" src="https://raw.githubusercontent.com/HeySound/.github/main/profile/mark.svg" alt="HeySound">
+    </picture>
+  </a>
 </p>
-<h1 align="center">HeySound</h1>
 <p align="center">
   Headphones and speakers in your Mac menu bar.<br>
   耳机和音箱，尽在 Mac 菜单栏。
