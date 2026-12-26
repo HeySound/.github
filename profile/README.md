@@ -37,8 +37,8 @@ Switch outputs and control volume. Audio Path shows sample rate, bit depth and a
 Test headphone or speaker controls one at a time. Skip or stop anytime. Results stay on your Mac unless you choose to share them. Private feedback requires no account.<br>
 为耳机或音箱测试连接，逐项验证控制。可以跳过或停止，结果先保存在本机。预览后可选择免登录私下反馈。
 
-[Download / 下载](https://github.com/HeySound/HeyBuds/releases/download/v2.0/HeySoundHelper-arm64.dmg) · macOS 26+ · Apple silicon · [Setup guide](https://github.com/HeySound/HeyBuds/blob/main/docs/ADAPT_DEVICE.md#english) · [适配指南](https://github.com/HeySound/HeyBuds/blob/main/docs/ADAPT_DEVICE.md)
+[Download / 下载](https://github.com/HeySound/HeySound-Helper/releases/download/v1.0/HeySoundHelper-arm64.dmg) · macOS 26+ · Apple silicon · [Setup guide](https://github.com/HeySound/HeySound-Helper/blob/main/docs/ADAPT_DEVICE.md#english) · [适配指南](https://github.com/HeySound/HeySound-Helper/blob/main/docs/ADAPT_DEVICE.md) · [GitHub](https://github.com/HeySound/HeySound-Helper)
 
 ---
 
-[Headphone issues / 耳机反馈](https://github.com/HeySound/HeyBuds/issues) · [Speaker issues / 音箱反馈](https://github.com/HeySound/HeySpeaker/issues) · [Helper guide / 助手指南](https://github.com/HeySound/HeyBuds/blob/main/docs/ADAPT_DEVICE.md) · [FAQ / 常见问题](https://heysound.github.io/#faq)
+[Headphone issues / 耳机反馈](https://github.com/HeySound/HeyBuds/issues) · [Speaker issues / 音箱反馈](https://github.com/HeySound/HeySpeaker/issues) · [Helper guide / 助手指南](https://github.com/HeySound/HeySound-Helper/blob/main/docs/ADAPT_DEVICE.md) · [FAQ / 常见问题](https://heysound.github.io/#faq)
