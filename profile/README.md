@@ -1,44 +1,57 @@
 <p align="center">
-  <a href="https://heysound.github.io/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HeySound/.github/main/profile/mark-dark.svg">
-      <img width="236" src="https://raw.githubusercontent.com/HeySound/.github/main/profile/mark.svg" alt="HeySound">
-    </picture>
-  </a>
+  <img src="https://raw.githubusercontent.com/HeySound/.github/main/profile/menu-bar.svg" width="1200" alt="HeySound">
 </p>
+
 <p align="center">
-  Headphones and speakers in your Mac menu bar.<br>
-  耳机和音箱，尽在 Mac 菜单栏。
+  <strong>Headphones and speakers in your Mac menu bar.</strong><br>
+  在 Mac 菜单栏管理耳机和音箱。
 </p>
+
 <p align="center">
-  <strong><a href="https://heysound.github.io/?lang=en#apps">Download for Mac</a></strong> ·
-  <strong><a href="https://heysound.github.io/?lang=zh#apps">中文官网下载</a></strong> ·
-  <a href="https://heysound.github.io/#devices">Device lookup / 查询设备</a>
+  <a href="https://heysound.github.io/#devices">Devices / 查型号</a> ·
+  <a href="https://heysound.github.io/#faq">FAQ / 常见问题</a>
 </p>
 
-### [HeyBuds 2.0](https://heysound.github.io/#heybuds)
+## HeyBuds
 
-Check earbud and case batteries, switch listening modes and manage multipoint on supported models. Optional Health shows seven days of listening time and average volume.<br>
-查看耳机和充电盒电量，在支持的型号上切换降噪、通透或管理双设备连接。开启「健康」后可回顾近七天的听音时长和平均音量。
+Check battery levels. Switch between noise cancellation and transparency on [supported models](https://github.com/HeySound/HeyBuds/blob/v2.0.2/README_EN.md#compatibility).<br>
+查看左右耳和充电盒电量，在[支持的型号](https://github.com/HeySound/HeyBuds/blob/v2.0.2/docs/SUPPORTED_DEVICES.md)上切换降噪和通透模式。
 
-[Download / 下载](https://github.com/HeySound/HeyBuds/releases/download/v2.0/HeyBuds-arm64.dmg) · macOS 26+ · Apple silicon · [Compatibility / 兼容性](https://github.com/HeySound/HeyBuds/blob/v2.0/docs/COMPATIBILITY.md) · [GitHub](https://github.com/HeySound/HeyBuds)
+**[Download 2.0.2 / 下载](https://github.com/HeySound/HeyBuds/releases/download/v2.0.2/HeyBuds-arm64.dmg)**　macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon<br>
+**[Classic 1.0 / 经典版](https://github.com/HeySound/HeyBuds/releases/download/v2.0/HeyBudsClassic-universal.dmg)**　macOS&nbsp;13–&NoBreak;15&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;+&nbsp;Intel
 
-[Download Classic 1.0 / 下载经典版](https://github.com/HeySound/HeyBuds/releases/download/v2.0/HeyBudsClassic-universal.dmg) · macOS 13–15 · Universal 2 (Apple silicon + Intel)
+[User guide](https://github.com/HeySound/HeyBuds/blob/v2.0.2/README_EN.md#install-and-use) · [中文指南](https://github.com/HeySound/HeyBuds/blob/v2.0.2/README.md#安装与使用) · [GitHub](https://github.com/HeySound/HeyBuds)
 
-### [HeySpeaker 0.3](https://github.com/HeySound/HeySpeaker)
+## HeySpeaker
 
-Switch outputs and control volume. Audio Path shows sample rate, bit depth and available USB-C cable details. Input and lighting controls are experimental on select speakers. Review Helper results in Setup & feedback.<br>
-切换 Mac 输出并调节音量。在「音频链路」查看传输协议、采样率、位深及可识别的 USB-C 线材规格。部分音箱可试用输入源和灯光控制。在「适配与反馈」中可查看助手的测试结果。
+Switch outputs, adjust volume and check sample rate and bit depth in Audio&nbsp;Path.<br>
+切换输出、调节音量，在「音频链路」查看采样率和位深。
 
-[Download / 下载](https://github.com/HeySound/HeySpeaker/releases/download/v0.3/HeySpeaker-arm64.dmg) · macOS 26+ · Apple silicon · [User guide](https://github.com/HeySound/HeySpeaker/blob/main/README_EN.md) · [中文指南](https://github.com/HeySound/HeySpeaker/blob/main/README.md) · [Releases / 版本记录](https://github.com/HeySound/HeySpeaker/releases)
+**[Download 0.3 / 下载](https://github.com/HeySound/HeySpeaker/releases/download/v0.3/HeySpeaker-arm64.dmg)**　macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon
 
-### [Helper 1.0](https://heysound.github.io/#heysoundhelper)
+[User guide](https://github.com/HeySound/HeySpeaker/blob/v0.3/README_EN.md#getting-started) · [中文指南](https://github.com/HeySound/HeySpeaker/blob/v0.3/README.md#开始使用) · [GitHub](https://github.com/HeySound/HeySpeaker)
 
-Test headphone or speaker controls one at a time. Skip or stop anytime. Results stay on your Mac unless you choose to share them. Private feedback requires no account.<br>
-为耳机或音箱测试连接，逐项验证控制。可以跳过或停止，结果先保存在本机。预览后可选择免登录私下反馈。
+## HeySound Helper
 
-[Download / 下载](https://github.com/HeySound/HeySound-Helper/releases/download/v1.0/HeySoundHelper-arm64.dmg) · macOS 26+ · Apple silicon · [Setup guide](https://github.com/HeySound/HeySound-Helper/blob/main/docs/ADAPT_DEVICE.md#english) · [适配指南](https://github.com/HeySound/HeySound-Helper/blob/main/docs/ADAPT_DEVICE.md) · [GitHub](https://github.com/HeySound/HeySound-Helper)
+Test controls one by one. Keep results on your Mac or share them privately without an account.<br>
+逐项测试耳机或音箱的控制功能。结果保存在本机，也可预览后免登录私下反馈。
+
+**Helper 1.0** supports only HeyBuds 2.0 and HeySpeaker 0.3. Setup for HeyBuds 2.0.2 is unavailable.<br>
+**Helper 1.0** 仅支持 HeyBuds 2.0 和 HeySpeaker 0.3，无法为 HeyBuds 2.0.2 新建适配。
+
+**[Get Helper 1.0 / 下载页](https://github.com/HeySound/HeySound-Helper/releases/tag/v1.0)**　macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon
+
+[Setup guide](https://github.com/HeySound/HeySound-Helper/blob/v1.0/docs/ADAPT_DEVICE.md#english) · [适配指南](https://github.com/HeySound/HeySound-Helper/blob/v1.0/docs/ADAPT_DEVICE.md) · [GitHub](https://github.com/HeySound/HeySound-Helper)
 
 ---
 
-[Headphone issues / 耳机反馈](https://github.com/HeySound/HeyBuds/issues) · [Speaker issues / 音箱反馈](https://github.com/HeySound/HeySpeaker/issues) · [Helper guide / 助手指南](https://github.com/HeySound/HeySound-Helper/blob/main/docs/ADAPT_DEVICE.md) · [FAQ / 常见问题](https://heysound.github.io/#faq)
+<p align="center">
+  <strong>Public feedback / 公开反馈</strong><br>
+  <a href="https://github.com/HeySound/HeyBuds/issues">HeyBuds</a> ·
+  <a href="https://github.com/HeySound/HeySpeaker/issues">HeySpeaker</a> ·
+  <a href="https://github.com/HeySound/HeySound-Helper/issues">Helper</a>
+</p>
+<p align="center">
+  <a href="https://heysound.github.io/?lang=en">HeySound in English</a> ·
+  <a href="https://heysound.github.io/?lang=zh">中文官网</a>
+</p>
