@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <strong>Headphones and speakers in your Mac menu bar.</strong><br>
+  <strong>Headphones and speakers in your Mac&nbsp;menu&nbsp;bar.</strong><br>
   在 Mac 菜单栏管理耳机和音箱。
 </p>
 
@@ -14,7 +14,7 @@
 
 ## HeyBuds
 
-Check battery levels. Switch between noise cancellation and transparency on [supported models](https://github.com/HeySound/HeyBuds/blob/v2.0.2/README_EN.md#compatibility).<br>
+Check battery levels. Switch between noise cancellation and transparency on [supported&nbsp;models](https://github.com/HeySound/HeyBuds/blob/v2.0.2/README_EN.md#compatibility).<br>
 查看左右耳和充电盒电量，在[支持的型号](https://github.com/HeySound/HeyBuds/blob/v2.0.2/docs/SUPPORTED_DEVICES.md)上切换降噪和通透模式。
 
 **[Download 2.0.2 / 下载](https://github.com/HeySound/HeyBuds/releases/download/v2.0.2/HeyBuds-arm64.dmg)**　macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon<br>
@@ -36,8 +36,8 @@ Switch outputs, adjust volume and check sample rate and bit depth in Audio&nbsp;
 Test controls one by one. Keep results on your Mac or share them privately without an account.<br>
 逐项测试耳机或音箱的控制功能。结果保存在本机，也可预览后免登录私下反馈。
 
-**Helper 1.0** supports only HeyBuds 2.0 and HeySpeaker 0.3. Setup for HeyBuds 2.0.2 is unavailable.<br>
-**Helper 1.0** 仅支持 HeyBuds 2.0 和 HeySpeaker 0.3，无法为 HeyBuds 2.0.2 新建适配。
+**Helper&nbsp;1.0** supports only HeyBuds&nbsp;2.0 and HeySpeaker&nbsp;0.3. Setup for HeyBuds&nbsp;2.0.2 is unavailable.<br>
+**Helper&nbsp;1.0** 仅适配 HeyBuds&nbsp;2.0 和 HeySpeaker&nbsp;0.3，暂不支持 HeyBuds&nbsp;2.0.2。
 
 **[Get Helper 1.0 / 下载页](https://github.com/HeySound/HeySound-Helper/releases/tag/v1.0)**　macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon
 
