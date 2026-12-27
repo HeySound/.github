@@ -14,13 +14,13 @@
 
 ## HeyBuds
 
-Check battery levels. Switch between noise cancellation and transparency on [supported&nbsp;models](https://github.com/HeySound/HeyBuds/blob/v2.0.2/README_EN.md#compatibility).<br>
-查看左右耳和充电盒电量，在[支持的型号](https://github.com/HeySound/HeyBuds/blob/v2.0.2/docs/SUPPORTED_DEVICES.md)上切换降噪和通透模式。
+Check battery levels. Switch between noise cancellation and transparency on [supported&nbsp;models](https://github.com/HeySound/HeyBuds/blob/v2.0.3/README_EN.md#compatibility).<br>
+查看左右耳和充电盒电量，在[支持的型号](https://github.com/HeySound/HeyBuds/blob/v2.0.3/docs/SUPPORTED_DEVICES.md)上切换降噪和通透模式。
 
-**[Download 2.0.2 / 下载](https://github.com/HeySound/HeyBuds/releases/download/v2.0.2/HeyBuds-arm64.dmg)**　macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon<br>
-**[Classic 1.0 / 经典版](https://github.com/HeySound/HeyBuds/releases/download/v2.0/HeyBudsClassic-universal.dmg)**　macOS&nbsp;13–&NoBreak;15&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;+&nbsp;Intel
+**[Download 2.0.3 / 下载](https://github.com/HeySound/HeyBuds/releases/download/v2.0.3/HeyBuds-arm64.dmg)**　macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon<br>
+**[Classic 1.0.1 / 经典版](https://github.com/HeySound/HeyBuds/releases/download/classic-v1.0.1/HeyBudsClassic-universal.dmg)**　macOS&nbsp;13–&NoBreak;15&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;+&nbsp;Intel
 
-[User guide](https://github.com/HeySound/HeyBuds/blob/v2.0.2/README_EN.md#install-and-use) · [中文指南](https://github.com/HeySound/HeyBuds/blob/v2.0.2/README.md#安装与使用) · [GitHub](https://github.com/HeySound/HeyBuds)
+[User&nbsp;guide](https://github.com/HeySound/HeyBuds/blob/v2.0.3/README_EN.md#install-and-use)&nbsp;·&nbsp;[中文指南](https://github.com/HeySound/HeyBuds/blob/v2.0.3/README.md#安装与使用)　[Classic&nbsp;guide](https://github.com/HeySound/HeyBuds/blob/classic-v1.0.1/README_EN.md#install-and-use)&nbsp;·&nbsp;[经&NoBreak;典&NoBreak;版&NoBreak;指&NoBreak;南](https://github.com/HeySound/HeyBuds/blob/classic-v1.0.1/README.md#安装与使用)&ensp;[GitHub](https://github.com/HeySound/HeyBuds)
 
 ## HeySpeaker
 
@@ -36,8 +36,8 @@ Switch outputs, adjust volume and check sample rate and bit depth in Audio&nbsp;
 Test controls one by one. Keep results on your Mac or share them privately without an account.<br>
 逐项测试耳机或音箱的控制功能。结果保存在本机，也可预览后免登录私下反馈。
 
-**Helper&nbsp;1.0** supports only HeyBuds&nbsp;2.0 and HeySpeaker&nbsp;0.3. Setup for HeyBuds&nbsp;2.0.2 is unavailable.<br>
-**Helper&nbsp;1.0** 仅适配 HeyBuds&nbsp;2.0 和 HeySpeaker&nbsp;0.3，暂不支持 HeyBuds&nbsp;2.0.2。
+**Helper&nbsp;1.0** supports only HeyBuds&nbsp;2.0 and HeySpeaker&nbsp;0.3. Setup is unavailable for HeyBuds&nbsp;2.0.3 and Classic&nbsp;1.0.1.<br>
+**Helper&nbsp;1.0** 仅适配 HeyBuds&nbsp;2.0 和 HeySpeaker&nbsp;0.3，暂不支持 HeyBuds&nbsp;2.0.3 和 Classic&nbsp;1.0.1。
 
 **[Get Helper 1.0 / 下载页](https://github.com/HeySound/HeySound-Helper/releases/tag/v1.0)**　macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon
 
