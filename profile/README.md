@@ -17,6 +17,10 @@
 Check battery levels. Switch between noise cancellation and transparency on [supported&nbsp;models](https://github.com/HeySound/HeyBuds/blob/v2.0.3/README_EN.md#compatibility).<br>
 查看左右耳和充电盒电量，在[支持的型号](https://github.com/HeySound/HeyBuds/blob/v2.0.3/docs/SUPPORTED_DEVICES.md)上切换降噪和通透模式。
 
+<p align="center">
+  <a href="https://heysound.github.io/assets/heybuds.mp4"><img src="https://heysound.github.io/assets/heybuds-poster.jpg" width="480" alt="Watch HeyBuds in 24 seconds / 观看 HeyBuds 短片（24 秒）"></a>
+</p>
+
 **[Download 2.0.3 / 下载](https://github.com/HeySound/HeyBuds/releases/download/v2.0.3/HeyBuds-arm64.dmg)**　macOS&nbsp;26+&nbsp;·&nbsp;Apple&nbsp;silicon<br>
 **[Classic 1.0.1 / 经典版](https://github.com/HeySound/HeyBuds/releases/download/classic-v1.0.1/HeyBudsClassic-universal.dmg)**　macOS&nbsp;13–&NoBreak;15&nbsp;·&nbsp;Apple&nbsp;silicon&nbsp;+&nbsp;Intel
 
